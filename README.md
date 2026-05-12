@@ -12,7 +12,7 @@ Fast and powerful web enumeration tool built for Bug Bounty Hunters and Penetrat
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/webenum.git
+git clone https://github.com/hemangkaushik/webenum.git
 cd webenum
 pip install -r requirements.txt
 ```
